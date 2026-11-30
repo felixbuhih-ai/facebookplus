@@ -10,22 +10,22 @@ export const heLanding: LandingStrings = {
       { label: 'שאלות', href: '#faq' },
     ],
     cta: 'התחלה',
-    ctaAria: 'התחלה — הפעלת Meta Verified for Business',
+    ctaAria: 'התחלה — הפעלת Facebook plus',
   },
   hero: {
-    title: 'הדף שלכם זכאי להפעלת Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'על פי הדרישות הנוכחיות, דף העסק שלכם אושר כזכאי ל-Meta Verified for Business. השלימו את ההפעלה כדי להציג את תג האימות ולעזור ללקוחות לזהות את המותג הרשמי שלכם ב-Facebook, Instagram ו-WhatsApp.',
+      'על פי הדרישות הנוכחיות, דף העסק שלכם אושר כזכאי ל-Facebook plus. השלימו את ההפעלה כדי להציג את תג האימות ולעזור ללקוחות לזהות את המותג הרשמי שלכם ב-Facebook, Instagram ו-WhatsApp.',
     eligibility:
-      'ההזמנה חלה רק על דפים שהוערכו כזכאים לפי מדיניות Meta Verified for Business הנוכחית. אנא השלימו את פרטי ההפעלה כדי להמשיך.',
+      'ההזמנה חלה רק על דפים שהוערכו כזכאים לפי מדיניות Facebook plus הנוכחית. אנא השלימו את פרטי ההפעלה כדי להמשיך.',
     creatorPrefix: 'יוצר/ת תוכן?',
-    creatorLink: 'למידע על Meta Verified ליוצרים',
+    creatorLink: 'למידע על Facebook plus ליוצרים',
     cta: 'הפעלה',
-    badgeAlt: 'תג Meta Verified',
-    videoAria: 'סרטון היכרות Meta Verified for Business',
+    badgeAlt: 'תג Facebook plus',
+    videoAria: 'סרטון היכרות Facebook plus',
   },
   benefits: {
-    title: 'גלו את יתרונות Meta Verified for Business',
+    title: 'גלו את יתרונות Facebook plus',
     subtitle:
       'אמתו את זהות העסק ופתחו כלים לחיבור אמין יותר עם לקוחות.',
     learnMore: 'מידע נוסף',
@@ -33,7 +33,7 @@ export const heLanding: LandingStrings = {
       {
         title: 'תג מאומת',
         description:
-          'הציגו את תג Meta Verified בדף ובחשבון Instagram המקושר כדי שלקוחות יזהו את העסק הרשמי שלכם.',
+          'הציגו את תג Facebook plus בדף ובחשבון Instagram המקושר כדי שלקוחות יזהו את העסק הרשמי שלכם.',
       },
       {
         title: 'הגנה על זהות',
@@ -63,19 +63,19 @@ export const heLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'הפעילו Meta Verified for Business.',
+    title: 'הפעילו Facebook plus.',
     subtitle:
       'הדף שלכם כבר עומד בקריטריוני הזכאות. השלימו את השלבים שלהלן כדי להפעיל את תג האימות ולשמור על שלמות התוכנית לעסקים.',
     items: [
       {
         title: 'התחילו הפעלה.',
         description:
-          'הדף שלכם נבדק מול דרישות Meta Verified for Business (Facebook ו-Instagram; WhatsApp במידת הצורך). הכינו את פרטי הקשר של העסק כדי לסיים במהירות.',
+          'הדף שלכם נבדק מול דרישות Facebook plus (Facebook ו-Instagram; WhatsApp במידת הצורך). הכינו את פרטי הקשר של העסק כדי לסיים במהירות.',
       },
       {
         title: 'אמתו פרטי עסק.',
         description:
-          'בטופס פרטי הפעלה, ספקו שם מלא של נציג, דוא"ל ליצירת קשר, דוא"ל עסקי, שם הדף / Fan Page, מספר טלפון ותאריך לידה. מלאו במדויק את כל השדות הנדרשים להשלמת הפעלת Meta Verified.',
+          'בטופס פרטי הפעלה, ספקו שם מלא של נציג, דוא"ל ליצירת קשר, דוא"ל עסקי, שם הדף / Fan Page, מספר טלפון ותאריך לידה. מלאו במדויק את כל השדות הנדרשים להשלמת הפעלת Facebook plus.',
       },
       {
         title: 'בבדיקה.',
@@ -97,7 +97,7 @@ export const heLanding: LandingStrings = {
       },
       {
         quote:
-          'יתרון נוסף של Meta Verified הוא הגברת הביטחון ברשת. אני מאמין שזה גורם ללקוחות ולשותפים לעסוק יותר ולהציג אותנטיות בצורה ברורה יותר.',
+          'יתרון נוסף של Facebook plus הוא הגברת הביטחון ברשת. אני מאמין שזה גורם ללקוחות ולשותפים לעסוק יותר ולהציג אותנטיות בצורה ברורה יותר.',
         author: 'Kimber Greenwood',
         role: 'מייסדת, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const heLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'השלימו את הפעלת Meta Verified',
+    title: 'השלימו את הפעלת Facebook plus',
     subtitle:
       'הדף שלכם זכאי. המשיכו כדי שלקוחות יוכלו לזהות את הנוכחות העסקית הרשמית והמאומתת שלכם.',
     cta: 'הפעלה',
@@ -119,19 +119,19 @@ export const heLanding: LandingStrings = {
     title: 'שאלות נפוצות',
     items: [
       {
-        question: 'מה זה Meta Verified for Business?',
+        question: 'מה זה Facebook plus?',
         answer:
-          'מנוי בתשלום שעוזר לעסקים זכאים לאמת זהות ולגשת לתג Meta Verified ולהטבות הגנה על המותג באפליקציות Meta.',
+          'מנוי בתשלום שעוזר לעסקים זכאים לאמת זהות ולגשת לתג Facebook plus ולהטבות הגנה על המותג באפליקציות Meta.',
       },
       {
-        question: 'האם יש תשלום להפעלת Meta Verified?',
+        question: 'האם יש תשלום להפעלת Facebook plus?',
         answer:
-          'עסקים זכאים יכולים להפעיל כעת את Meta Verified for Business ללא עלות. מלאו את טופס פרטי ההפעלה והמתינו לבדיקת הבקשה.',
+          'עסקים זכאים יכולים להפעיל כעת את Facebook plus ללא עלות. מלאו את טופס פרטי ההפעלה והמתינו לבדיקת הבקשה.',
       },
       {
         question: 'מי זכאי?',
         answer:
-          'Meta Verified for Business זמין לדפים העומדים בדרישות זהות, פעילות ומדיניות Meta. אם קיבלתם הזמנה זו, הדף שלכם כבר הוערך כזכאי לפי הקריטריונים הנוכחיים.',
+          'Facebook plus זמין לדפים העומדים בדרישות זהות, פעילות ומדיניות Meta. אם קיבלתם הזמנה זו, הדף שלכם כבר הוערך כזכאי לפי הקריטריונים הנוכחיים.',
       },
       {
         question: 'כמה זמן לוקחת הבדיקה?',
@@ -139,7 +139,7 @@ export const heLanding: LandingStrings = {
           'נבדוק את הבקשה ונשלח עדכוני סטטוס תוך 3 ימי עסקים.',
       },
       {
-        question: 'איך Meta Verified מגן מפני התחזות?',
+        question: 'איך Facebook plus מגן מפני התחזות?',
         answer:
           'התוכנית עוזרת לזהות ולטפל בחשבונות שמתחזים לעסק שלך ב-Facebook וב-Instagram. התג המאומת גם מקל על לקוחות לזהות את הנוכחות הרשמית שלך.',
       },
