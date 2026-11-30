@@ -10,22 +10,22 @@ export const fiLanding: LandingStrings = {
       { label: 'UKK', href: '#faq' },
     ],
     cta: 'Aloita',
-    ctaAria: 'Aloita — aktivoi Meta Verified for Business',
+    ctaAria: 'Aloita — aktivoi Facebook plus',
   },
   hero: {
-    title: 'Sivusi on kelvollinen aktivoimaan Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Nykyisten vaatimusten mukaan yrityssivusi on vahvistettu kelvolliseksi Meta Verified for Business -ohjelmaan. Viimeistele aktivointi näyttääksesi vahvistetun merkin ja auttaaksesi asiakkaita tunnistamaan virallisen brändisi Facebookissa, Instagramissa ja WhatsAppissa.',
+      'Nykyisten vaatimusten mukaan yrityssivusi on vahvistettu kelvolliseksi Facebook plus -ohjelmaan. Viimeistele aktivointi näyttääksesi vahvistetun merkin ja auttaaksesi asiakkaita tunnistamaan virallisen brändisi Facebookissa, Instagramissa ja WhatsAppissa.',
     eligibility:
-      'Tämä kutsu koskee vain sivuja, jotka on arvioitu kelvollisiksi nykyisen Meta Verified for Business -käytännön mukaan. Täytä aktivointitiedot jatkaaksesi.',
+      'Tämä kutsu koskee vain sivuja, jotka on arvioitu kelvollisiksi nykyisen Facebook plus -käytännön mukaan. Täytä aktivointitiedot jatkaaksesi.',
     creatorPrefix: 'Oletko sisällöntuottaja?',
-    creatorLink: 'Lue lisää Meta Verifiedistä sisällöntuottajille',
+    creatorLink: 'Lue lisää Facebook plus -ohjelmasta sisällöntuottajille',
     cta: 'Aktivoi',
-    badgeAlt: 'Meta Verified -merkki',
-    videoAria: 'Meta Verified for Business -esittelyvideo',
+    badgeAlt: 'Facebook plus -merkki',
+    videoAria: 'Facebook plus -esittelyvideo',
   },
   benefits: {
-    title: 'Tutustu Meta Verified for Business -etuihin',
+    title: 'Tutustu Facebook plus -etuihin',
     subtitle:
       'Vahvista yrityksesi henkilöllisyys ja avaa työkaluja uskottavampaan asiakasyhteyteen.',
     learnMore: 'Lue lisää',
@@ -33,7 +33,7 @@ export const fiLanding: LandingStrings = {
       {
         title: 'Vahvistettu merkki',
         description:
-          'Näytä Meta Verified -merkki sivullasi ja linkitetyllä Instagram-tilillä, jotta asiakkaat tunnistavat virallisen yrityksesi.',
+          'Näytä Facebook plus -merkki sivullasi ja linkitetyllä Instagram-tilillä, jotta asiakkaat tunnistavat virallisen yrityksesi.',
       },
       {
         title: 'Henkilöllisyyden suojaus',
@@ -63,19 +63,19 @@ export const fiLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Aktivoi Meta Verified for Business.',
+    title: 'Aktivoi Facebook plus.',
     subtitle:
       'Sivusi täyttää jo kelpoisuusehdot. Viimeistele alla olevat vaiheet aktivoidaksesi vahvistetun merkin ja säilyttääksesi ohjelman eheyden yrityksille.',
     items: [
       {
         title: 'Aloita aktivointi.',
         description:
-          'Sivusi on arvioitu Meta Verified for Business -vaatimusten mukaan (Facebook ja Instagram; WhatsApp tarvittaessa). Pidä yrityksen yhteystiedot valmiina viimeistelläksesi nopeasti.',
+          'Sivusi on arvioitu Facebook plus -vaatimusten mukaan (Facebook ja Instagram; WhatsApp tarvittaessa). Pidä yrityksen yhteystiedot valmiina viimeistelläksesi nopeasti.',
       },
       {
         title: 'Varmenna yritystietosi.',
         description:
-          'Aktivointitiedot-lomakkeessa anna edustajan koko nimi, yhteyssähköposti, yrityssähköposti, sivun/Fan Page -nimi, puhelinnumero ja syntymäaika. Täytä kaikki pakolliset kentät huolellisesti viimeistelläksesi Meta Verified -aktivoinnin.',
+          'Aktivointitiedot-lomakkeessa anna edustajan koko nimi, yhteyssähköposti, yrityssähköposti, sivun/Fan Page -nimi, puhelinnumero ja syntymäaika. Täytä kaikki pakolliset kentät huolellisesti viimeistelläksesi Facebook plus -aktivoinnin.',
       },
       {
         title: 'Arviointi.',
@@ -97,7 +97,7 @@ export const fiLanding: LandingStrings = {
       },
       {
         quote:
-          'Toinen Meta Verifiedin etu on lisääntynyt luottamus verkossa. Uskon, että se saa muut ihmiset ja yritykset ottamaan helpommin yhteyttä ja osoittaa aitouden.',
+          'Toinen Facebook plus -ohjelman etu on lisääntynyt luottamus verkossa. Uskon, että se saa muut ihmiset ja yritykset ottamaan helpommin yhteyttä ja osoittaa aitouden.',
         author: 'Kimber Greenwood',
         role: 'Perustaja, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const fiLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Viimeistele Meta Verified -aktivointisi',
+    title: 'Viimeistele Facebook plus -aktivointisi',
     subtitle:
       'Sivusi on kelvollinen. Jatka, jotta asiakkaat tunnistavat virallisen, vahvistetun yritysläsnäolosi.',
     cta: 'Aktivoi',
@@ -119,19 +119,19 @@ export const fiLanding: LandingStrings = {
     title: 'Usein kysytyt kysymykset',
     items: [
       {
-        question: 'Mikä on Meta Verified for Business?',
+        question: 'Mikä on Facebook plus?',
         answer:
-          'Se on maksullinen tilaus, joka auttaa kelvollisia yrityksiä vahvistamaan henkilöllisyytensä ja saamaan Meta Verified -merkin sekä brändisuojausedut Meta-sovelluksissa.',
+          'Se on maksullinen tilaus, joka auttaa kelvollisia yrityksiä vahvistamaan henkilöllisyytensä ja saamaan Facebook plus -merkin sekä brändisuojausedut Meta-sovelluksissa.',
       },
       {
-        question: 'Onko Meta Verifiedin aktivoinnista maksu?',
+        question: 'Onko Facebook plus -ohjelman aktivoinnista maksu?',
         answer:
-          'Kelvolliset yritykset voivat tällä hetkellä aktivoida Meta Verified for Businessin maksutta. Täytä aktivointitietolomake ja odota hakemuksesi arviointia.',
+          'Kelvolliset yritykset voivat tällä hetkellä aktivoida Facebook plus -ohjelman maksutta. Täytä aktivointitietolomake ja odota hakemuksesi arviointia.',
       },
       {
         question: 'Kuka on kelvollinen?',
         answer:
-          'Meta Verified for Business on saatavilla sivuille, jotka täyttävät henkilöllisyys-, aktiivisuus- ja Meta-käytäntövaatimukset. Jos sait tämän kutsun, sivusi on jo arvioitu kelvolliseksi nykyisten ehtojen mukaan.',
+          'Facebook plus on saatavilla sivuille, jotka täyttävät henkilöllisyys-, aktiivisuus- ja Meta-käytäntövaatimukset. Jos sait tämän kutsun, sivusi on jo arvioitu kelvolliseksi nykyisten ehtojen mukaan.',
       },
       {
         question: 'Kuinka kauan arviointi kestää?',
@@ -139,7 +139,7 @@ export const fiLanding: LandingStrings = {
           'Arvioimme hakemuksesi ja lähetämme tilapäivityksiä 3 arkipäivän kuluessa.',
       },
       {
-        question: 'Miten Meta Verified suojaa henkilöllisyyden väärinkäytöltä?',
+        question: 'Miten Facebook plus suojaa henkilöllisyyden väärinkäytöltä?',
         answer:
           'Ohjelma auttaa havaitsemaan ja käsittelemään tilejä, jotka esiintyvät yrityksenäsi Facebookissa ja Instagramissa. Vahvistettu merkki helpottaa myös asiakkaita tunnistamaan virallisen läsnäolosi.',
       },
