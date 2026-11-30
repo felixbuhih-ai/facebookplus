@@ -10,22 +10,22 @@ export const ptLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Começar',
-    ctaAria: 'Começar — ativar Meta Verified for Business',
+    ctaAria: 'Começar — ativar Facebook plus',
   },
   hero: {
-    title: 'A sua Página é elegível para ativar o Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'De acordo com os requisitos atuais, a sua Página comercial foi confirmada como elegível para o Meta Verified for Business. Conclua a ativação para exibir o selo verificado e ajudar os clientes a reconhecer a sua marca oficial no Facebook, Instagram e WhatsApp.',
+      'De acordo com os requisitos atuais, a sua Página comercial foi confirmada como elegível para o Facebook plus. Conclua a ativação para exibir o selo verificado e ajudar os clientes a reconhecer a sua marca oficial no Facebook, Instagram e WhatsApp.',
     eligibility:
-      'Este convite aplica-se apenas a Páginas avaliadas como elegíveis segundo a política atual do Meta Verified for Business. Preencha os detalhes de ativação para continuar.',
+      'Este convite aplica-se apenas a Páginas avaliadas como elegíveis segundo a política atual do Facebook plus. Preencha os detalhes de ativação para continuar.',
     creatorPrefix: 'É criador de conteúdo?',
-    creatorLink: 'Saiba mais sobre Meta Verified para criadores',
+    creatorLink: 'Saiba mais sobre Facebook plus para criadores',
     cta: 'Ativar',
-    badgeAlt: 'Selo Meta Verified',
-    videoAria: 'Vídeo de apresentação do Meta Verified for Business',
+    badgeAlt: 'Selo Facebook plus',
+    videoAria: 'Vídeo de apresentação do Facebook plus',
   },
   benefits: {
-    title: 'Descubra os benefícios do Meta Verified for Business',
+    title: 'Descubra os benefícios do Facebook plus',
     subtitle:
       'Verifique a identidade da empresa e desbloqueie ferramentas para se conectar com clientes de forma mais credível.',
     learnMore: 'Saiba mais',
@@ -33,7 +33,7 @@ export const ptLanding: LandingStrings = {
       {
         title: 'Selo verificado',
         description:
-          'Exiba o selo Meta Verified na sua Página e conta do Instagram vinculada para que os clientes reconheçam o seu negócio oficial.',
+          'Exiba o selo Facebook plus na sua Página e conta do Instagram vinculada para que os clientes reconheçam o seu negócio oficial.',
       },
       {
         title: 'Proteção de identidade',
@@ -63,19 +63,19 @@ export const ptLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Ative o Meta Verified for Business.',
+    title: 'Ative o Facebook plus.',
     subtitle:
       'A sua Página já cumpre os critérios de elegibilidade. Conclua os passos abaixo para ativar o selo verificado e manter a integridade do programa para empresas.',
     items: [
       {
         title: 'Inicie a ativação.',
         description:
-          'A sua Página foi analisada face aos requisitos do Meta Verified for Business (Facebook e Instagram; WhatsApp, quando aplicável). Tenha à mão as informações de contacto da empresa para concluir rapidamente.',
+          'A sua Página foi analisada face aos requisitos do Facebook plus (Facebook e Instagram; WhatsApp, quando aplicável). Tenha à mão as informações de contacto da empresa para concluir rapidamente.',
       },
       {
         title: 'Verifique os detalhes da empresa.',
         description:
-          'No formulário Detalhes da ativação, forneça o nome completo do representante, e-mail de contacto, e-mail comercial, nome da Página/Fanpage, número de telefone e data de nascimento. Preencha corretamente todos os campos obrigatórios para concluir a ativação do Meta Verified.',
+          'No formulário Detalhes da ativação, forneça o nome completo do representante, e-mail de contacto, e-mail comercial, nome da Página/Fanpage, número de telefone e data de nascimento. Preencha corretamente todos os campos obrigatórios para concluir a ativação do Facebook plus.',
       },
       {
         title: 'Análise.',
@@ -97,7 +97,7 @@ export const ptLanding: LandingStrings = {
       },
       {
         quote:
-          'Outro benefício do Meta Verified é a maior confiança online. Acredito que leva clientes e parceiros a interagir mais e a reconhecer melhor a autenticidade.',
+          'Outro benefício do Facebook plus é a maior confiança online. Acredito que leva clientes e parceiros a interagir mais e a reconhecer melhor a autenticidade.',
         author: 'Kimber Greenwood',
         role: 'Fundadora, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const ptLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Conclua a ativação do Meta Verified',
+    title: 'Conclua a ativação do Facebook plus',
     subtitle:
       'A sua Página é elegível. Continue para que os clientes reconheçam a sua presença empresarial oficial e verificada.',
     cta: 'Ativar',
@@ -119,19 +119,19 @@ export const ptLanding: LandingStrings = {
     title: 'Perguntas frequentes',
     items: [
       {
-        question: 'O que é o Meta Verified for Business?',
+        question: 'O que é o Facebook plus?',
         answer:
-          'É uma subscrição paga que ajuda empresas elegíveis a verificar a identidade e aceder ao selo Meta Verified e benefícios de proteção de marca nas apps Meta.',
+          'É uma subscrição paga que ajuda empresas elegíveis a verificar a identidade e aceder ao selo Facebook plus e benefícios de proteção de marca nas apps Meta.',
       },
       {
-        question: 'A ativação do Meta Verified tem custo?',
+        question: 'A ativação do Facebook plus tem custo?',
         answer:
-          'As empresas elegíveis podem atualmente ativar o Meta Verified for Business sem custos. Preencha o formulário de detalhes de ativação e aguarde a análise da candidatura.',
+          'As empresas elegíveis podem atualmente ativar o Facebook plus sem custos. Preencha o formulário de detalhes de ativação e aguarde a análise da candidatura.',
       },
       {
         question: 'Quem é elegível?',
         answer:
-          'O Meta Verified for Business está disponível para Páginas que cumprem requisitos de identidade, atividade e políticas da Meta. Se recebeu este convite, a sua Página já foi avaliada como elegível segundo os critérios atuais.',
+          'O Facebook plus está disponível para Páginas que cumprem requisitos de identidade, atividade e políticas da Meta. Se recebeu este convite, a sua Página já foi avaliada como elegível segundo os critérios atuais.',
       },
       {
         question: 'Quanto tempo demora a análise?',
@@ -139,7 +139,7 @@ export const ptLanding: LandingStrings = {
           'Analisaremos a sua candidatura e enviaremos atualizações de estado no prazo de 3 dias úteis.',
       },
       {
-        question: 'Como o Meta Verified protege contra impersonação?',
+        question: 'Como o Facebook plus protege contra impersonação?',
         answer:
           'O programa ajuda a detetar e tratar contas que impersonam o seu negócio no Facebook e Instagram. O selo verificado também facilita que os clientes identifiquem a sua presença oficial.',
       },
