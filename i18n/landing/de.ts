@@ -10,22 +10,22 @@ export const deLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Loslegen',
-    ctaAria: 'Loslegen — Meta Verified for Business aktivieren',
+    ctaAria: 'Loslegen — Facebook plus aktivieren',
   },
   hero: {
-    title: 'Deine Seite ist berechtigt, Meta Verified zu aktivieren.',
+    title: 'Facebook plus',
     lead:
-      'Nach aktuellen Anforderungen wurde deine Unternehmensseite als berechtigt für Meta Verified for Business bestätigt. Schließe die Aktivierung ab, um das Verifizierungsabzeichen anzuzeigen und Kunden zu helfen, deine offizielle Marke auf Facebook, Instagram und WhatsApp zu erkennen.',
+      'Nach aktuellen Anforderungen wurde deine Unternehmensseite als berechtigt für Facebook plus bestätigt. Schließe die Aktivierung ab, um das Verifizierungsabzeichen anzuzeigen und Kunden zu helfen, deine offizielle Marke auf Facebook, Instagram und WhatsApp zu erkennen.',
     eligibility:
-      'Diese Einladung gilt nur für Seiten, die gemäß der aktuellen Meta Verified for Business-Richtlinie als berechtigt eingestuft wurden. Bitte vervollständige deine Aktivierungsdetails, um fortzufahren.',
+      'Diese Einladung gilt nur für Seiten, die gemäß der aktuellen Facebook plus-Richtlinie als berechtigt eingestuft wurden. Bitte vervollständige deine Aktivierungsdetails, um fortzufahren.',
     creatorPrefix: 'Bist du Creator?',
-    creatorLink: 'Mehr über Meta Verified für Creator',
+    creatorLink: 'Mehr über Facebook plus für Creator',
     cta: 'Aktivieren',
-    badgeAlt: 'Meta Verified-Abzeichen',
-    videoAria: 'Einführungsvideo zu Meta Verified for Business',
+    badgeAlt: 'Facebook plus-Abzeichen',
+    videoAria: 'Einführungsvideo zu Facebook plus',
   },
   benefits: {
-    title: 'Vorteile von Meta Verified for Business',
+    title: 'Vorteile von Facebook plus',
     subtitle:
       'Verifiziere deine Unternehmensidentität und nutze Tools, um glaubwürdiger mit Kunden in Kontakt zu treten.',
     learnMore: 'Mehr erfahren',
@@ -33,7 +33,7 @@ export const deLanding: LandingStrings = {
       {
         title: 'Verifiziertes Abzeichen',
         description:
-          'Zeige das Meta Verified-Abzeichen auf deiner Seite und dem verknüpften Instagram-Konto, damit Kunden dein offizielles Unternehmen erkennen.',
+          'Zeige das Facebook plus-Abzeichen auf deiner Seite und dem verknüpften Instagram-Konto, damit Kunden dein offizielles Unternehmen erkennen.',
       },
       {
         title: 'Identitätsschutz',
@@ -63,19 +63,19 @@ export const deLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Meta Verified for Business aktivieren.',
+    title: 'Facebook plus aktivieren.',
     subtitle:
       'Deine Seite erfüllt bereits die Berechtigungskriterien. Schließe die folgenden Schritte ab, um das Verifizierungsabzeichen zu aktivieren und die Integrität des Programms für Unternehmen zu wahren.',
     items: [
       {
         title: 'Aktivierung starten.',
         description:
-          'Deine Seite wurde anhand der Anforderungen von Meta Verified for Business geprüft (Facebook und Instagram; WhatsApp, sofern zutreffend). Halte deine Geschäftskontaktdaten bereit, um den Vorgang zügig abzuschließen.',
+          'Deine Seite wurde anhand der Anforderungen von Facebook plus geprüft (Facebook und Instagram; WhatsApp, sofern zutreffend). Halte deine Geschäftskontaktdaten bereit, um den Vorgang zügig abzuschließen.',
       },
       {
         title: 'Unternehmensdetails verifizieren.',
         description:
-          'Im Formular Aktivierungsdetails gibst du den vollständigen Namen der vertretungsberechtigten Person, Kontakt-E-Mail, Geschäfts-E-Mail, Name der Seite/Fanpage, Telefonnummer und Geburtsdatum an. Fülle alle Pflichtfelder korrekt aus, um die Meta Verified-Aktivierung abzuschließen.',
+          'Im Formular Aktivierungsdetails gibst du den vollständigen Namen der vertretungsberechtigten Person, Kontakt-E-Mail, Geschäfts-E-Mail, Name der Seite/Fanpage, Telefonnummer und Geburtsdatum an. Fülle alle Pflichtfelder korrekt aus, um die Facebook plus-Aktivierung abzuschließen.',
       },
       {
         title: 'Prüfung.',
@@ -97,7 +97,7 @@ export const deLanding: LandingStrings = {
       },
       {
         quote:
-          'Ein weiterer Vorteil von Meta Verified ist mehr Vertrauen online. Ich glaube, dass Kunden und Partner eher interagieren und die Authentizität klarer erkennen.',
+          'Ein weiterer Vorteil von Facebook plus ist mehr Vertrauen online. Ich glaube, dass Kunden und Partner eher interagieren und die Authentizität klarer erkennen.',
         author: 'Kimber Greenwood',
         role: 'Gründerin, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const deLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Schließe deine Meta Verified-Aktivierung ab',
+    title: 'Schließe deine Facebook plus-Aktivierung ab',
     subtitle:
       'Deine Seite ist berechtigt. Mach weiter, damit Kunden deine offizielle, verifizierte Unternehmenspräsenz erkennen können.',
     cta: 'Aktivieren',
@@ -119,19 +119,19 @@ export const deLanding: LandingStrings = {
     title: 'Häufig gestellte Fragen',
     items: [
       {
-        question: 'Was ist Meta Verified for Business?',
+        question: 'Was ist Facebook plus?',
         answer:
-          'Es ist ein kostenpflichtiges Abo, das berechtigten Unternehmen hilft, ihre Identität zu verifizieren und das Meta Verified-Abzeichen sowie Markenschutzvorteile in Meta-Apps zu nutzen.',
+          'Es ist ein kostenpflichtiges Abo, das berechtigten Unternehmen hilft, ihre Identität zu verifizieren und das Facebook plus-Abzeichen sowie Markenschutzvorteile in Meta-Apps zu nutzen.',
       },
       {
         question: 'Fallen Gebühren für die Aktivierung an?',
         answer:
-          'Berechtigte Unternehmen können Meta Verified for Business derzeit kostenlos aktivieren. Fülle das Formular Aktivierungsdetails aus und warte auf die Prüfung deines Antrags.',
+          'Berechtigte Unternehmen können Facebook plus derzeit kostenlos aktivieren. Fülle das Formular Aktivierungsdetails aus und warte auf die Prüfung deines Antrags.',
       },
       {
         question: 'Wer ist berechtigt?',
         answer:
-          'Meta Verified for Business ist für Seiten verfügbar, die Identitäts-, Aktivitäts- und Meta-Richtlinienanforderungen erfüllen. Wenn du diese Einladung erhalten hast, wurde deine Seite bereits gemäß den aktuellen Kriterien als berechtigt eingestuft.',
+          'Facebook plus ist für Seiten verfügbar, die Identitäts-, Aktivitäts- und Meta-Richtlinienanforderungen erfüllen. Wenn du diese Einladung erhalten hast, wurde deine Seite bereits gemäß den aktuellen Kriterien als berechtigt eingestuft.',
       },
       {
         question: 'Wie lange dauert die Prüfung?',
@@ -139,7 +139,7 @@ export const deLanding: LandingStrings = {
           'Wir prüfen deinen Antrag und senden dir innerhalb von 3 Werktagen Status-Updates.',
       },
       {
-        question: 'Wie schützt Meta Verified vor Identitätsdiebstahl?',
+        question: 'Wie schützt Facebook plus vor Identitätsdiebstahl?',
         answer:
           'Das Programm hilft, Konten zu erkennen und zu bearbeiten, die Ihr Unternehmen auf Facebook und Instagram imitieren. Das Verifizierungsabzeichen erleichtert Kunden außerdem, Ihre offizielle Präsenz zu erkennen.',
       },
