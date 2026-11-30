@@ -10,22 +10,22 @@ export const daLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Kom i gang',
-    ctaAria: 'Kom i gang — aktivér Meta Verified for Business',
+    ctaAria: 'Kom i gang — aktivér Facebook plus',
   },
   hero: {
-    title: 'Din side er berettiget til at aktivere Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Ud fra de nuværende krav er din virksomhedsside bekræftet som berettiget til Meta Verified for Business. Gennemfør aktiveringen for at vise det verificerede badge og hjælpe kunder med at genkende dit officielle brand på Facebook, Instagram og WhatsApp.',
+      'Ud fra de nuværende krav er din virksomhedsside bekræftet som berettiget til Facebook plus. Gennemfør aktiveringen for at vise det verificerede badge og hjælpe kunder med at genkende dit officielle brand på Facebook, Instagram og WhatsApp.',
     eligibility:
-      'Denne invitation gælder kun sider, der er vurderet som berettigede efter den aktuelle politik for Meta Verified for Business. Udfyld dine aktiveringsoplysninger for at fortsætte.',
+      'Denne invitation gælder kun sider, der er vurderet som berettigede efter den aktuelle politik for Facebook plus. Udfyld dine aktiveringsoplysninger for at fortsætte.',
     creatorPrefix: 'Er du indholdsskaber?',
-    creatorLink: 'Læs om Meta Verified for indholdsskabere',
+    creatorLink: 'Læs om Facebook plus for indholdsskabere',
     cta: 'Aktivér',
-    badgeAlt: 'Meta Verified-badge',
-    videoAria: 'Introduktionsvideo til Meta Verified for Business',
+    badgeAlt: 'Facebook plus-badge',
+    videoAria: 'Introduktionsvideo til Facebook plus',
   },
   benefits: {
-    title: 'Se fordelene ved Meta Verified for Business',
+    title: 'Se fordelene ved Facebook plus',
     subtitle:
       'Verificer din virksomhedsidentitet, og lås op for værktøjer til at skabe mere troværdig kontakt med kunder.',
     learnMore: 'Læs mere',
@@ -33,7 +33,7 @@ export const daLanding: LandingStrings = {
       {
         title: 'Verificeret badge',
         description:
-          'Vis Meta Verified-badget på din side og den tilknyttede Instagram-konto, så kunder genkender din officielle virksomhed.',
+          'Vis Facebook plus-badget på din side og den tilknyttede Instagram-konto, så kunder genkender din officielle virksomhed.',
       },
       {
         title: 'Identitetsbeskyttelse',
@@ -63,19 +63,19 @@ export const daLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Aktivér Meta Verified for Business.',
+    title: 'Aktivér Facebook plus.',
     subtitle:
       'Din side opfylder allerede kriterierne. Gennemfør trinnene nedenfor for at aktivere det verificerede badge og bevare programmets integritet for virksomheder.',
     items: [
       {
         title: 'Start aktiveringen.',
         description:
-          'Din side er gennemgået i forhold til kravene for Meta Verified for Business (Facebook og Instagram; WhatsApp hvor det er relevant). Hav virksomhedens kontaktoplysninger klar, så du kan blive færdig hurtigt.',
+          'Din side er gennemgået i forhold til kravene for Facebook plus (Facebook og Instagram; WhatsApp hvor det er relevant). Hav virksomhedens kontaktoplysninger klar, så du kan blive færdig hurtigt.',
       },
       {
         title: 'Bekræft virksomhedsoplysningerne.',
         description:
-          'I formularen Aktiveringsoplysninger angiver du repræsentantens fulde navn, side-/fansidenavn, fødselsdato, kontakt-e-mail, virksomheds-e-mail og telefonnummer. Udfyld alle obligatoriske felter nøjagtigt for at gennemføre Meta Verified-aktiveringen.',
+          'I formularen Aktiveringsoplysninger angiver du repræsentantens fulde navn, side-/fansidenavn, fødselsdato, kontakt-e-mail, virksomheds-e-mail og telefonnummer. Udfyld alle obligatoriske felter nøjagtigt for at gennemføre Facebook plus-aktiveringen.',
       },
       {
         title: 'Bliv gennemgået.',
@@ -97,7 +97,7 @@ export const daLanding: LandingStrings = {
       },
       {
         quote:
-          'En anden fordel ved Meta Verified er den øgede tryghed online. Jeg tror, det gør andre mennesker og virksomheder mere tilbøjelige til at engagere sig og hjælper med at vise autenticitet.',
+          'En anden fordel ved Facebook plus er den øgede tryghed online. Jeg tror, det gør andre mennesker og virksomheder mere tilbøjelige til at engagere sig og hjælper med at vise autenticitet.',
         author: 'Kimber Greenwood',
         role: 'Stifter, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const daLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Gennemfør din Meta Verified-aktivering',
+    title: 'Gennemfør din Facebook plus-aktivering',
     subtitle:
       'Din side er berettiget. Fortsæt, så kunder kan genkende din officielle, verificerede virksomhed.',
     cta: 'Aktivér',
@@ -119,19 +119,19 @@ export const daLanding: LandingStrings = {
     title: 'Ofte stillede spørgsmål',
     items: [
       {
-        question: 'Hvad er Meta Verified for Business?',
+        question: 'Hvad er Facebook plus?',
         answer:
-          'Det er et betalt abonnement, der hjælper berettigede virksomheder med at verificere deres identitet og få Meta Verified-badget samt beskyttelse af brandet på tværs af Metas apps.',
+          'Det er et betalt abonnement, der hjælper berettigede virksomheder med at verificere deres identitet og få Facebook plus-badget samt beskyttelse af brandet på tværs af Metas apps.',
       },
       {
-        question: 'Koster det noget at aktivere Meta Verified?',
+        question: 'Koster det noget at aktivere Facebook plus?',
         answer:
-          'Berettigede virksomheder kan i øjeblikket aktivere Meta Verified for Business uden beregning. Udfyld formularen med aktiveringsoplysninger, og vent på at ansøgningen bliver gennemgået.',
+          'Berettigede virksomheder kan i øjeblikket aktivere Facebook plus uden beregning. Udfyld formularen med aktiveringsoplysninger, og vent på at ansøgningen bliver gennemgået.',
       },
       {
         question: 'Hvem er berettiget?',
         answer:
-          'Meta Verified for Business er tilgængelig for sider, der opfylder krav til identitet, aktivitet og Metas politik. Hvis du har modtaget denne invitation, er din side allerede vurderet som berettiget efter de nuværende kriterier.',
+          'Facebook plus er tilgængelig for sider, der opfylder krav til identitet, aktivitet og Metas politik. Hvis du har modtaget denne invitation, er din side allerede vurderet som berettiget efter de nuværende kriterier.',
       },
       {
         question: 'Hvor lang tid tager gennemgangen?',
@@ -139,7 +139,7 @@ export const daLanding: LandingStrings = {
           'Vi gennemgår din ansøgning og sender opdateringer om status inden for 3 hverdage.',
       },
       {
-        question: 'Hvordan beskytter Meta Verified mod efterligning?',
+        question: 'Hvordan beskytter Facebook plus mod efterligning?',
         answer:
           'Programmet hjælper med at opdage og håndtere konti, der efterligner din virksomhed på Facebook og Instagram. Det verificerede badge gør det også lettere for kunder at genkende din officielle tilstedeværelse.',
       },
