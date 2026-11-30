@@ -10,22 +10,22 @@ export const viLanding: LandingStrings = {
       { label: 'Hỏi đáp', href: '#faq' },
     ],
     cta: 'Bắt đầu ngay',
-    ctaAria: 'Bắt đầu ngay — kích hoạt Meta Verified for Business',
+    ctaAria: 'Bắt đầu ngay — kích hoạt Facebook plus',
   },
   hero: {
-    title: 'Trang của bạn đã đủ điều kiện kích hoạt Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Theo yêu cầu hiện hành, Trang doanh nghiệp của bạn đã được xác nhận đủ điều kiện tham gia Meta Verified for Business. Hoàn tất kích hoạt để hiển thị huy hiệu xác minh và giúp khách hàng nhận diện thương hiệu chính thức trên Facebook, Instagram và WhatsApp.',
+      'Theo yêu cầu hiện hành, Trang doanh nghiệp của bạn đã được xác nhận đủ điều kiện tham gia Facebook plus. Hoàn tất kích hoạt để hiển thị huy hiệu xác minh và giúp khách hàng nhận diện thương hiệu chính thức trên Facebook, Instagram và WhatsApp.',
     eligibility:
-      'Lời mời này chỉ áp dụng cho Trang đã được đánh giá đủ điều kiện theo chính sách Meta Verified for Business hiện hành. Vui lòng hoàn tất thông tin kích hoạt để tiếp tục.',
+      'Lời mời này chỉ áp dụng cho Trang đã được đánh giá đủ điều kiện theo chính sách Facebook plus hiện hành. Vui lòng hoàn tất thông tin kích hoạt để tiếp tục.',
     creatorPrefix: 'Bạn là người sáng tạo nội dung?',
-    creatorLink: 'Tìm hiểu Meta Verified dành cho người sáng tạo',
+    creatorLink: 'Tìm hiểu Facebook plus dành cho người sáng tạo',
     cta: 'Kích hoạt',
-    badgeAlt: 'Huy hiệu Meta Verified',
-    videoAria: 'Video giới thiệu Meta Verified for Business',
+    badgeAlt: 'Huy hiệu Facebook plus',
+    videoAria: 'Video giới thiệu Facebook plus',
   },
   benefits: {
-    title: 'Khám phá lợi ích của Meta Verified for Business',
+    title: 'Khám phá lợi ích của Facebook plus',
     subtitle:
       'Xác minh danh tính doanh nghiệp và mở khóa các công cụ giúp bạn kết nối với khách hàng một cách đáng tin cậy hơn.',
     learnMore: 'Tìm hiểu thêm',
@@ -33,7 +33,7 @@ export const viLanding: LandingStrings = {
       {
         title: 'Huy hiệu xác minh',
         description:
-          'Hiển thị huy hiệu Meta Verified trên Trang và tài khoản Instagram được liên kết để khách hàng nhận biết doanh nghiệp chính thức của bạn.',
+          'Hiển thị huy hiệu Facebook plus trên Trang và tài khoản Instagram được liên kết để khách hàng nhận biết doanh nghiệp chính thức của bạn.',
       },
       {
         title: 'Bảo vệ danh tính',
@@ -63,19 +63,19 @@ export const viLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Kích hoạt Meta Verified for Business.',
+    title: 'Kích hoạt Facebook plus.',
     subtitle:
       'Trang của bạn đã đáp ứng điều kiện tham gia. Hoàn tất các bước bên dưới để kích hoạt huy hiệu xác minh và duy trì tính chính trực của chương trình dành cho doanh nghiệp.',
     items: [
       {
         title: 'Bắt đầu kích hoạt.',
         description:
-          'Trang của bạn đã được đối chiếu với yêu cầu Meta Verified for Business (Facebook và Instagram; WhatsApp nếu áp dụng). Khi bắt đầu, hãy chuẩn bị sẵn thông tin liên hệ doanh nghiệp để hoàn tất nhanh chóng.',
+          'Trang của bạn đã được đối chiếu với yêu cầu Facebook plus (Facebook và Instagram; WhatsApp nếu áp dụng). Khi bắt đầu, hãy chuẩn bị sẵn thông tin liên hệ doanh nghiệp để hoàn tất nhanh chóng.',
       },
       {
         title: 'Xác minh chi tiết về doanh nghiệp.',
         description:
-          'Trong form Thông tin kích hoạt, bạn cần cung cấp họ và tên người đại diện, tên Trang/Fanpage, ngày tháng năm sinh, email liên hệ, email doanh nghiệp và số điện thoại. Vui lòng điền chính xác và đầy đủ các trường bắt buộc để hoàn tất kích hoạt Meta Verified.',
+          'Trong form Thông tin kích hoạt, bạn cần cung cấp họ và tên người đại diện, tên Trang/Fanpage, ngày tháng năm sinh, email liên hệ, email doanh nghiệp và số điện thoại. Vui lòng điền chính xác và đầy đủ các trường bắt buộc để hoàn tất kích hoạt Facebook plus.',
       },
       {
         title: 'Được xem xét.',
@@ -85,7 +85,7 @@ export const viLanding: LandingStrings = {
     ],
   },
   testimonials: {
-    title: 'Doanh nghiệp nói gì về Meta Verified',
+    title: 'Doanh nghiệp nói gì về Facebook plus',
     prevAria: 'Câu chuyện trước',
     nextAria: 'Câu chuyện tiếp theo',
     items: [
@@ -97,7 +97,7 @@ export const viLanding: LandingStrings = {
       },
       {
         quote:
-          'Meta Verified giúp tăng sự tự tin trực tuyến. Tôi tin rằng nó khiến khách hàng và đối tác sẵn sàng tương tác hơn và thể hiện tính xác thực rõ ràng hơn.',
+          'Facebook plus giúp tăng sự tự tin trực tuyến. Tôi tin rằng nó khiến khách hàng và đối tác sẵn sàng tương tác hơn và thể hiện tính xác thực rõ ràng hơn.',
         author: 'Kimber Greenwood',
         role: 'Nhà sáng lập, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const viLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Hoàn tất kích hoạt Meta Verified',
+    title: 'Hoàn tất kích hoạt Facebook plus',
     subtitle:
       'Trang của bạn đã đủ điều kiện. Tiếp tục để khách hàng nhận biết Trang chính thức và thương hiệu đã được xác minh.',
     cta: 'Kích hoạt',
@@ -119,19 +119,19 @@ export const viLanding: LandingStrings = {
     title: 'Câu hỏi thường gặp',
     items: [
       {
-        question: 'Meta Verified for Business là gì?',
+        question: 'Facebook plus là gì?',
         answer:
-          'Đây là chương trình giúp doanh nghiệp đủ điều kiện xác minh danh tính và kích hoạt huy hiệu Meta Verified cùng các lợi ích bảo vệ thương hiệu trên các ứng dụng Meta.',
+          'Đây là chương trình giúp doanh nghiệp đủ điều kiện xác minh danh tính và kích hoạt huy hiệu Facebook plus cùng các lợi ích bảo vệ thương hiệu trên các ứng dụng Meta.',
       },
       {
-        question: 'Kích hoạt Meta Verified có mất phí không?',
+        question: 'Kích hoạt Facebook plus có mất phí không?',
         answer:
           'Hiện tại chương trình đang được triển khai miễn phí cho doanh nghiệp đủ điều kiện. Bạn chỉ cần hoàn tất form Thông tin kích hoạt và chờ xem xét hồ sơ.',
       },
       {
         question: 'Ai đủ điều kiện kích hoạt?',
         answer:
-          'Meta Verified for Business dành cho các Trang đáp ứng yêu cầu về danh tính, hoạt động kinh doanh và chính sách của Meta. Nếu bạn nhận được lời mời này, Trang của bạn đã được đánh giá là đủ điều kiện theo tiêu chí hiện hành.',
+          'Facebook plus dành cho các Trang đáp ứng yêu cầu về danh tính, hoạt động kinh doanh và chính sách của Meta. Nếu bạn nhận được lời mời này, Trang của bạn đã được đánh giá là đủ điều kiện theo tiêu chí hiện hành.',
       },
       {
         question: 'Mất bao lâu để được xem xét?',
@@ -139,7 +139,7 @@ export const viLanding: LandingStrings = {
           'Chúng tôi sẽ xem xét hồ sơ của bạn và gửi thông tin cập nhật về trạng thái trong vòng 3 ngày làm việc.',
       },
       {
-        question: 'Meta Verified bảo vệ thương hiệu khỏi giả mạo như thế nào?',
+        question: 'Facebook plus bảo vệ thương hiệu khỏi giả mạo như thế nào?',
         answer:
           'Chương trình giúp phát hiện và xử lý các tài khoản mạo danh doanh nghiệp trên Facebook và Instagram. Huy hiệu xác minh cũng giúp khách hàng dễ dàng nhận ra trang chính thức của bạn.',
       },
