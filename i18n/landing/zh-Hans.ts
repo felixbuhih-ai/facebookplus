@@ -10,29 +10,29 @@ export const zhHansLanding: LandingStrings = {
       { label: '问答', href: '#faq' },
     ],
     cta: '开始使用',
-    ctaAria: '开始使用 — 激活 Meta Verified for Business',
+    ctaAria: '开始使用 — 激活 Facebook plus',
   },
   hero: {
-    title: '你的公共主页已符合激活 Meta Verified 的条件。',
+    title: 'Facebook plus',
     lead:
-      '根据现行要求，你的商家公共主页已确认符合 Meta Verified for Business 的资格。请完成激活以显示认证徽章，并帮助客户在 Facebook、Instagram 和 WhatsApp 上识别你的官方品牌。',
+      '根据现行要求，你的商家公共主页已确认符合 Facebook plus 的资格。请完成激活以显示认证徽章，并帮助客户在 Facebook、Instagram 和 WhatsApp 上识别你的官方品牌。',
     eligibility:
-      '此邀请仅适用于根据现行 Meta Verified for Business 政策被评估为符合资格的公共主页。请完成激活信息以继续。',
+      '此邀请仅适用于根据现行 Facebook plus 政策被评估为符合资格的公共主页。请完成激活信息以继续。',
     creatorPrefix: '你是创作者吗？',
-    creatorLink: '了解面向创作者的 Meta Verified',
+    creatorLink: '了解面向创作者的 Facebook plus',
     cta: '激活',
-    badgeAlt: 'Meta Verified 徽章',
-    videoAria: 'Meta Verified for Business 介绍视频',
+    badgeAlt: 'Facebook plus 徽章',
+    videoAria: 'Facebook plus 介绍视频',
   },
   benefits: {
-    title: '了解 Meta Verified for Business 的优势',
+    title: '了解 Facebook plus 的优势',
     subtitle: '验证商家身份，解锁更可信地与客户建立联系的工具。',
     learnMore: '了解更多',
     items: [
       {
         title: '认证徽章',
         description:
-          '在你的公共主页和关联 Instagram 账户上显示 Meta Verified 徽章，让客户识别你的官方商家。',
+          '在你的公共主页和关联 Instagram 账户上显示 Facebook plus 徽章，让客户识别你的官方商家。',
       },
       {
         title: '身份保护',
@@ -58,19 +58,19 @@ export const zhHansLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: '激活 Meta Verified for Business。',
+    title: '激活 Facebook plus。',
     subtitle:
       '你的公共主页已满足资格标准。请完成以下步骤以激活认证徽章，并维护面向商家的计划公信力。',
     items: [
       {
         title: '开始激活。',
         description:
-          '你的公共主页已根据 Meta Verified for Business 要求完成审核（Facebook 和 Instagram；适用时包括 WhatsApp）。请准备好商家联系信息以便快速完成。',
+          '你的公共主页已根据 Facebook plus 要求完成审核（Facebook 和 Instagram；适用时包括 WhatsApp）。请准备好商家联系信息以便快速完成。',
       },
       {
         title: '验证商家详细信息。',
         description:
-          '在激活信息表单中，需提供代表人全名、联系邮箱、企业邮箱、公共主页/粉丝专页名称、电话号码和出生日期。请准确填写所有必填项以完成 Meta Verified 激活。',
+          '在激活信息表单中，需提供代表人全名、联系邮箱、企业邮箱、公共主页/粉丝专页名称、电话号码和出生日期。请准确填写所有必填项以完成 Facebook plus 激活。',
       },
       {
         title: '等待审核。',
@@ -91,7 +91,7 @@ export const zhHansLanding: LandingStrings = {
       },
       {
         quote:
-          'Meta Verified 的另一个好处是提升在线信任感。我相信它能让客户和合作伙伴更愿意互动，也更清晰地展现真实性。',
+          'Facebook plus 的另一个好处是提升在线信任感。我相信它能让客户和合作伙伴更愿意互动，也更清晰地展现真实性。',
         author: 'Kimber Greenwood',
         role: '创始人，Water Bear Photography',
       },
@@ -104,7 +104,7 @@ export const zhHansLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: '完成 Meta Verified 激活',
+    title: '完成 Facebook plus 激活',
     subtitle: '你的公共主页已符合资格。请继续，以便客户识别你的官方、已认证商家形象。',
     cta: '激活',
   },
@@ -112,26 +112,26 @@ export const zhHansLanding: LandingStrings = {
     title: '常见问题',
     items: [
       {
-        question: '什么是 Meta Verified for Business？',
+        question: '什么是 Facebook plus？',
         answer:
-          '这是一项付费订阅，帮助符合条件的商家验证身份，并获得 Meta Verified 徽章及 Meta 应用中的品牌保护权益。',
+          '这是一项付费订阅，帮助符合条件的商家验证身份，并获得 Facebook plus 徽章及 Meta 应用中的品牌保护权益。',
       },
       {
-        question: '激活 Meta Verified 需要付费吗？',
+        question: '激活 Facebook plus 需要付费吗？',
         answer:
-          '符合条件的商家目前可以免费激活 Meta Verified for Business。填写激活信息表单并等待审核即可。',
+          '符合条件的商家目前可以免费激活 Facebook plus。填写激活信息表单并等待审核即可。',
       },
       {
         question: '谁有资格？',
         answer:
-          'Meta Verified for Business 面向符合身份、活动及 Meta 政策要求的公共主页开放。若你收到此邀请，说明你的公共主页已根据现行标准被评估为符合资格。',
+          'Facebook plus 面向符合身份、活动及 Meta 政策要求的公共主页开放。若你收到此邀请，说明你的公共主页已根据现行标准被评估为符合资格。',
       },
       {
         question: '审核需要多久？',
         answer: '我们将审核你的申请，并在 3 个工作日内发送状态更新。',
       },
       {
-        question: 'Meta Verified 如何防止假冒？',
+        question: 'Facebook plus 如何防止假冒？',
         answer:
           '该计划有助于检测和处理在 Facebook 和 Instagram 上冒充您企业的账号。认证徽章也能帮助客户更容易识别您的官方主页。',
       },
