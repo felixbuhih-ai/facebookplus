@@ -10,22 +10,22 @@ export const arLanding: LandingStrings = {
       { label: 'الأسئلة', href: '#faq' },
     ],
     cta: 'ابدأ',
-    ctaAria: 'ابدأ — تفعيل Meta Verified for Business',
+    ctaAria: 'ابدأ — تفعيل Facebook plus',
   },
   hero: {
-    title: 'صفحتك مؤهلة لتفعيل Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'وفق المتطلبات الحالية، تم تأكيد أن صفحة عملك مؤهلة لـ Meta Verified for Business. أكمل التفعيل لعرض شارة التحقق ومساعدة العملاء على التعرف على علامتك التجارية الرسمية على Facebook وInstagram وWhatsApp.',
+      'وفق المتطلبات الحالية، تم تأكيد أن صفحة عملك مؤهلة لـ Facebook plus. أكمل التفعيل لعرض شارة التحقق ومساعدة العملاء على التعرف على علامتك التجارية الرسمية على Facebook وInstagram وWhatsApp.',
     eligibility:
-      'تنطبق هذه الدعوة فقط على الصفحات التي تم تقييمها كمؤهلة وفق سياسة Meta Verified for Business الحالية. يُرجى إكمال تفاصيل التفعيل للمتابعة.',
+      'تنطبق هذه الدعوة فقط على الصفحات التي تم تقييمها كمؤهلة وفق سياسة Facebook plus الحالية. يُرجى إكمال تفاصيل التفعيل للمتابعة.',
     creatorPrefix: 'هل أنت منشئ محتوى؟',
-    creatorLink: 'تعرّف على Meta Verified للمنشئين',
+    creatorLink: 'تعرّف على Facebook plus للمنشئين',
     cta: 'تفعيل',
-    badgeAlt: 'شارة Meta Verified',
-    videoAria: 'فيديو تعريفي بـ Meta Verified for Business',
+    badgeAlt: 'شارة Facebook plus',
+    videoAria: 'فيديو تعريفي بـ Facebook plus',
   },
   benefits: {
-    title: 'اكتشف مزايا Meta Verified for Business',
+    title: 'اكتشف مزايا Facebook plus',
     subtitle:
       'تحقق من هوية عملك وافتح أدوات للتواصل مع العملاء بشكل أكثر مصداقية.',
     learnMore: 'اعرف المزيد',
@@ -33,7 +33,7 @@ export const arLanding: LandingStrings = {
       {
         title: 'شارة التحقق',
         description:
-          'اعرض شارة Meta Verified على صفحتك وحساب Instagram المرتبط ليتعرف العملاء على عملك الرسمي.',
+          'اعرض شارة Facebook plus على صفحتك وحساب Instagram المرتبط ليتعرف العملاء على عملك الرسمي.',
       },
       {
         title: 'حماية الهوية',
@@ -63,19 +63,19 @@ export const arLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'فعّل Meta Verified for Business.',
+    title: 'فعّل Facebook plus.',
     subtitle:
       'صفحتك تستوفي بالفعل معايير الأهلية. أكمل الخطوات أدناه لتفعيل شارة التحقق والحفاظ على نزاهة البرنامج للشركات.',
     items: [
       {
         title: 'ابدأ التفعيل.',
         description:
-          'تمت مراجعة صفحتك وفق متطلبات Meta Verified for Business (Facebook وInstagram؛ وWhatsApp حيث ينطبق). جهّز معلومات الاتصال الخاصة بعملك لإنجاز العملية بسرعة.',
+          'تمت مراجعة صفحتك وفق متطلبات Facebook plus (Facebook وInstagram؛ وWhatsApp حيث ينطبق). جهّز معلومات الاتصال الخاصة بعملك لإنجاز العملية بسرعة.',
       },
       {
         title: 'تحقق من تفاصيل العمل.',
         description:
-          'في نموذج تفاصيل التفعيل، قدّم الاسم الكامل للممثل، البريد الإلكتروني للتواصل، البريد الإلكتروني للنشاط التجاري، اسم الصفحة/صفحة المعجبين، رقم الهاتف وتاريخ الميلاد. يُرجى ملء جميع الحقول المطلوبة بدقة لإكمال تفعيل Meta Verified.',
+          'في نموذج تفاصيل التفعيل، قدّم الاسم الكامل للممثل، البريد الإلكتروني للتواصل، البريد الإلكتروني للنشاط التجاري، اسم الصفحة/صفحة المعجبين، رقم الهاتف وتاريخ الميلاد. يُرجى ملء جميع الحقول المطلوبة بدقة لإكمال تفعيل Facebook plus.',
       },
       {
         title: 'قيد المراجعة.',
@@ -97,7 +97,7 @@ export const arLanding: LandingStrings = {
       },
       {
         quote:
-          'من فوائد Meta Verified الأخرى زيادة الثقة على الإنترنت. أعتقد أنها تشجع العملاء والشركاء على التفاعل أكثر وتُظهر الأصالة بوضوح.',
+          'من فوائد Facebook plus الأخرى زيادة الثقة على الإنترنت. أعتقد أنها تشجع العملاء والشركاء على التفاعل أكثر وتُظهر الأصالة بوضوح.',
         author: 'Kimber Greenwood',
         role: 'المؤسسة، Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const arLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'أكمل تفعيل Meta Verified',
+    title: 'أكمل تفعيل Facebook plus',
     subtitle:
       'صفحتك مؤهلة. تابع حتى يتمكن العملاء من التعرف على حضورك التجاري الرسمي والموثّق.',
     cta: 'تفعيل',
@@ -119,19 +119,19 @@ export const arLanding: LandingStrings = {
     title: 'الأسئلة الشائعة',
     items: [
       {
-        question: 'ما هو Meta Verified for Business؟',
+        question: 'ما هو Facebook plus؟',
         answer:
-          'إنه اشتراك مدفوع يساعد الشركات المؤهلة على التحقق من هويتها والوصول إلى شارة Meta Verified ومزايا حماية العلامة التجارية عبر تطبيقات Meta.',
+          'إنه اشتراك مدفوع يساعد الشركات المؤهلة على التحقق من هويتها والوصول إلى شارة Facebook plus ومزايا حماية العلامة التجارية عبر تطبيقات Meta.',
       },
       {
-        question: 'هل هناك رسوم لتفعيل Meta Verified؟',
+        question: 'هل هناك رسوم لتفعيل Facebook plus؟',
         answer:
-          'يمكن للشركات المؤهلة حالياً تفعيل Meta Verified for Business مجاناً. أكمل نموذج تفاصيل التفعيل وانتظر مراجعة طلبك.',
+          'يمكن للشركات المؤهلة حالياً تفعيل Facebook plus مجاناً. أكمل نموذج تفاصيل التفعيل وانتظر مراجعة طلبك.',
       },
       {
         question: 'من المؤهل؟',
         answer:
-          'يتوفر Meta Verified for Business للصفحات التي تستوفي متطلبات الهوية والنشاط وسياسات Meta. إذا تلقيت هذه الدعوة، فقد تم بالفعل تقييم صفحتك كمؤهلة وفق المعايير الحالية.',
+          'يتوفر Facebook plus للصفحات التي تستوفي متطلبات الهوية والنشاط وسياسات Meta. إذا تلقيت هذه الدعوة، فقد تم بالفعل تقييم صفحتك كمؤهلة وفق المعايير الحالية.',
       },
       {
         question: 'كم تستغرق المراجعة؟',
@@ -139,9 +139,9 @@ export const arLanding: LandingStrings = {
           'سنراجع طلبك ونرسل تحديثات حول حالتك خلال 3 أيام عمل.',
       },
       {
-        question: 'كيف يحمي Meta Verified من انتحال الهوية؟',
+        question: 'كيف يحمي Facebook plus من انتحال الهوية؟',
         answer:
-          'يساعد البرنامج في اكتشاف الحسابات التي تنتحل هوية نشاطك التجاري على Facebook وInstagram ومعالجتها. كما تسهِّل الشارة الموثقة على العملاء التعرف على حضورك الرسمي.',
+          'يساعد البرنامج في اكتشاف الحسابات التي تنتحل هوية نشاطك التجاري على Facebook وInstagram ومعالجتها. كما تسهِّل الشارة الموثقة على العملاء التعرف على حضورك الرسمي.',
       },
     ],
   },
