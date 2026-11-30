@@ -10,22 +10,22 @@ export const jaLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: '始める',
-    ctaAria: '始める — Meta Verified for Business を有効化',
+    ctaAria: '始める — Facebook plus を有効化',
   },
   hero: {
-    title: 'あなたのページは Meta Verified を有効化する対象です。',
+    title: 'Facebook plus',
     lead:
-      '現行の要件に基づき、ビジネスページは Meta Verified for Business の対象として確認されました。有効化を完了して認証バッジを表示し、Facebook、Instagram、WhatsApp 上で公式ブランドとして認識されやすくしましょう。',
+      '現行の要件に基づき、ビジネスページは Facebook plus の対象として確認されました。有効化を完了して認証バッジを表示し、Facebook、Instagram、WhatsApp 上で公式ブランドとして認識されやすくしましょう。',
     eligibility:
-      'このご案内は、現行の Meta Verified for Business ポリシーに基づき対象と評価されたページにのみ適用されます。続行するには有効化情報の入力を完了してください。',
+      'このご案内は、現行の Facebook plus ポリシーに基づき対象と評価されたページにのみ適用されます。続行するには有効化情報の入力を完了してください。',
     creatorPrefix: 'クリエイターですか？',
-    creatorLink: 'クリエイター向け Meta Verified について',
+    creatorLink: 'クリエイター向け Facebook plus について',
     cta: '有効化',
-    badgeAlt: 'Meta Verified バッジ',
-    videoAria: 'Meta Verified for Business 紹介動画',
+    badgeAlt: 'Facebook plus バッジ',
+    videoAria: 'Facebook plus 紹介動画',
   },
   benefits: {
-    title: 'Meta Verified for Business のメリット',
+    title: 'Facebook plus のメリット',
     subtitle:
       'ビジネス ID を確認し、お客様とより信頼できる形でつながるためのツールを利用できます。',
     learnMore: '詳しく見る',
@@ -33,7 +33,7 @@ export const jaLanding: LandingStrings = {
       {
         title: '認証バッジ',
         description:
-          'ページとリンクされた Instagram アカウントに Meta Verified バッジを表示し、公式ビジネスであることをお客様に示します。',
+          'ページとリンクされた Instagram アカウントに Facebook plus バッジを表示し、公式ビジネスであることをお客様に示します。',
       },
       {
         title: 'ID 保護',
@@ -63,19 +63,19 @@ export const jaLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Meta Verified for Business を有効化。',
+    title: 'Facebook plus を有効化。',
     subtitle:
       'ページはすでに対象条件を満たしています。以下の手順を完了して認証バッジを有効化し、ビジネス向けプログラムの信頼性を維持してください。',
     items: [
       {
         title: '有効化を開始。',
         description:
-          'ページは Meta Verified for Business の要件（Facebook と Instagram、該当する場合は WhatsApp）に照らして確認済みです。迅速に完了できるよう、ビジネスの連絡先情報をご用意ください。',
+          'ページは Facebook plus の要件（Facebook と Instagram、該当する場合は WhatsApp）に照らして確認済みです。迅速に完了できるよう、ビジネスの連絡先情報をご用意ください。',
       },
       {
         title: 'ビジネス情報の確認。',
         description:
-          '有効化の詳細フォームでは、代表者氏名、連絡用メール、ビジネス用メール、ページ／ファンページ名、電話番号、生年月日を入力します。Meta Verified の有効化を完了するには、すべての必須項目を正確に入力してください。',
+          '有効化の詳細フォームでは、代表者氏名、連絡用メール、ビジネス用メール、ページ／ファンページ名、電話番号、生年月日を入力します。Facebook plus の有効化を完了するには、すべての必須項目を正確に入力してください。',
       },
       {
         title: '審査。',
@@ -97,7 +97,7 @@ export const jaLanding: LandingStrings = {
       },
       {
         quote:
-          'Meta Verified のもう一つの利点は、オンラインでの信頼感の向上です。顧客やパートナーがより交流しやすくなり、真正性が明確に伝わると思います。',
+          'Facebook plus のもう一つの利点は、オンラインでの信頼感の向上です。顧客やパートナーがより交流しやすくなり、真正性が明確に伝わると思います。',
         author: 'Kimber Greenwood',
         role: '創業者、Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const jaLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Meta Verified の有効化を完了する',
+    title: 'Facebook plus の有効化を完了する',
     subtitle:
       'ページは対象です。お客様が公式・認証済みのビジネスプレゼンスを認識できるよう、続行してください。',
     cta: '有効化',
@@ -119,19 +119,19 @@ export const jaLanding: LandingStrings = {
     title: 'よくある質問',
     items: [
       {
-        question: 'Meta Verified for Business とは？',
+        question: 'Facebook plus とは？',
         answer:
-          '対象ビジネスが ID を確認し、Meta Verified バッジと Meta アプリ全体でのブランド保護のメリットを利用できる有料サブスクリプションです。',
+          '対象ビジネスが ID を確認し、Facebook plus バッジと Meta アプリ全体でのブランド保護のメリットを利用できる有料サブスクリプションです。',
       },
       {
-        question: 'Meta Verified の有効化に費用はかかりますか？',
+        question: 'Facebook plus の有効化に費用はかかりますか？',
         answer:
-          '対象ビジネスは現在、Meta Verified for Business を無料で有効化できます。有効化情報フォームを入力し、審査結果をお待ちください。',
+          '対象ビジネスは現在、Facebook plus を無料で有効化できます。有効化情報フォームを入力し、審査結果をお待ちください。',
       },
       {
         question: '対象となるのは誰ですか？',
         answer:
-          'Meta Verified for Business は、ID、活動、Meta ポリシーの要件を満たすページが利用できます。このご案内を受け取った場合、ページは現行の基準に基づきすでに対象と評価されています。',
+          'Facebook plus は、ID、活動、Meta ポリシーの要件を満たすページが利用できます。このご案内を受け取った場合、ページは現行の基準に基づきすでに対象と評価されています。',
       },
       {
         question: '審査にはどのくらいかかりますか？',
