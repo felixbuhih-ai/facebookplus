@@ -10,22 +10,22 @@ export const svLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Kom igång',
-    ctaAria: 'Kom igång — aktivera Meta Verified for Business',
+    ctaAria: 'Kom igång — aktivera Facebook plus',
   },
   hero: {
-    title: 'Din sida är berättigad att aktivera Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Enligt nuvarande krav har din företagssida bekräftats som berättigad till Meta Verified for Business. Slutför aktiveringen för att visa den verifierade märkningen och hjälpa kunder att känna igen ditt officiella varumärke på Facebook, Instagram och WhatsApp.',
+      'Enligt nuvarande krav har din företagssida bekräftats som berättigad till Facebook plus. Slutför aktiveringen för att visa den verifierade märkningen och hjälpa kunder att känna igen ditt officiella varumärke på Facebook, Instagram och WhatsApp.',
     eligibility:
-      'Denna inbjudan gäller endast sidor som bedömts som berättigade enligt gällande policy för Meta Verified for Business. Fyll i dina aktiveringsuppgifter för att fortsätta.',
+      'Denna inbjudan gäller endast sidor som bedömts som berättigade enligt gällande policy för Facebook plus. Fyll i dina aktiveringsuppgifter för att fortsätta.',
     creatorPrefix: 'Är du kreatör?',
-    creatorLink: 'Läs om Meta Verified för kreatörer',
+    creatorLink: 'Läs om Facebook plus för kreatörer',
     cta: 'Aktivera',
-    badgeAlt: 'Meta Verified-märkning',
-    videoAria: 'Introduktionsvideo för Meta Verified for Business',
+    badgeAlt: 'Facebook plus-märkning',
+    videoAria: 'Introduktionsvideo för Facebook plus',
   },
   benefits: {
-    title: 'Upptäck fördelarna med Meta Verified for Business',
+    title: 'Upptäck fördelarna med Facebook plus',
     subtitle:
       'Verifiera ditt företags identitet och lås upp verktyg för att nå kunder mer trovärdigt.',
     learnMore: 'Läs mer',
@@ -33,7 +33,7 @@ export const svLanding: LandingStrings = {
       {
         title: 'Verifierad märkning',
         description:
-          'Visa Meta Verified-märkningen på din sida och länkade Instagram-konto så att kunder känner igen ditt officiella företag.',
+          'Visa Facebook plus-märkningen på din sida och länkade Instagram-konto så att kunder känner igen ditt officiella företag.',
       },
       {
         title: 'Identitetsskydd',
@@ -63,14 +63,14 @@ export const svLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Aktivera Meta Verified for Business.',
+    title: 'Aktivera Facebook plus.',
     subtitle:
       'Din sida uppfyller redan behörighetskriterierna. Slutför stegen nedan för att aktivera den verifierade märkningen och upprätthålla programmets integritet för företag.',
     items: [
       {
         title: 'Starta aktivering.',
         description:
-          'Din sida har granskats mot kraven för Meta Verified for Business (Facebook och Instagram; WhatsApp där det är tillämpligt). Ha företagets kontaktuppgifter redo för att kunna avsluta snabbt.',
+          'Din sida har granskats mot kraven för Facebook plus (Facebook och Instagram; WhatsApp där det är tillämpligt). Ha företagets kontaktuppgifter redo för att kunna avsluta snabbt.',
       },
       {
         title: 'Verifiera dina företagsuppgifter.',
@@ -97,7 +97,7 @@ export const svLanding: LandingStrings = {
       },
       {
         quote:
-          'En annan fördel med Meta Verified är det ökade förtroendet online. Jag tror att det gör att andra personer och företag är mer benägna att engagera sig och visar äkthet.',
+          'En annan fördel med Facebook plus är det ökade förtroendet online. Jag tror att det gör att andra personer och företag är mer benägna att engagera sig och visar äkthet.',
         author: 'Kimber Greenwood',
         role: 'Grundare, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const svLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Slutför din Meta Verified-aktivering',
+    title: 'Slutför din Facebook plus-aktivering',
     subtitle:
       'Din sida är berättigad. Fortsätt så att kunder kan känna igen din officiella, verifierade företagsnärvaro.',
     cta: 'Aktivera',
@@ -119,19 +119,19 @@ export const svLanding: LandingStrings = {
     title: 'Vanliga frågor',
     items: [
       {
-        question: 'Vad är Meta Verified for Business?',
+        question: 'Vad är Facebook plus?',
         answer:
-          'Det är en betald prenumeration som hjälper berättigade företag verifiera sin identitet och få tillgång till Meta Verified-märkningen plus varumärkesskydd i Meta-apparna.',
+          'Det är en betald prenumeration som hjälper berättigade företag verifiera sin identitet och få tillgång till Facebook plus-märkningen plus varumärkesskydd i Meta-apparna.',
       },
       {
-        question: 'Kostar det att aktivera Meta Verified?',
+        question: 'Kostar det att aktivera Facebook plus?',
         answer:
-          'Berättigade företag kan för närvarande aktivera Meta Verified for Business utan kostnad. Fyll i aktiveringsformuläret och vänta på att din ansökan granskas.',
+          'Berättigade företag kan för närvarande aktivera Facebook plus utan kostnad. Fyll i aktiveringsformuläret och vänta på att din ansökan granskas.',
       },
       {
         question: 'Vem är berättigad?',
         answer:
-          'Meta Verified for Business är tillgängligt för sidor som uppfyller krav på identitet, aktivitet och Metas policyer. Om du fått denna inbjudan har din sida redan bedömts som berättigad enligt gällande kriterier.',
+          'Facebook plus är tillgängligt för sidor som uppfyller krav på identitet, aktivitet och Metas policyer. Om du fått denna inbjudan har din sida redan bedömts som berättigad enligt gällande kriterier.',
       },
       {
         question: 'Hur lång tid tar granskningen?',
@@ -139,7 +139,7 @@ export const svLanding: LandingStrings = {
           'Vi granskar din ansökan och skickar statusuppdateringar inom 3 arbetsdagar.',
       },
       {
-        question: 'Hur skyddar Meta Verified mot imitation?',
+        question: 'Hur skyddar Facebook plus mot imitation?',
         answer:
           'Programmet hjälper till att upptäcka och hantera konton som imiterar ditt företag på Facebook och Instagram. Den verifierade märkningen gör det också enklare för kunder att identifiera din officiella närvaro.',
       },
