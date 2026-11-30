@@ -10,22 +10,22 @@ export const nbLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Kom i gang',
-    ctaAria: 'Kom i gang — aktiver Meta Verified for Business',
+    ctaAria: 'Kom i gang — aktiver Facebook plus',
   },
   hero: {
-    title: 'Siden din er kvalifisert til å aktivere Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Ut fra gjeldende krav er bedriftssiden din bekreftet som kvalifisert for Meta Verified for Business. Fullfør aktiveringen for å vise det verifiserte merket og hjelpe kunder med å kjenne igjen det offisielle merket ditt på Facebook, Instagram og WhatsApp.',
+      'Ut fra gjeldende krav er bedriftssiden din bekreftet som kvalifisert for Facebook plus. Fullfør aktiveringen for å vise det verifiserte merket og hjelpe kunder med å kjenne igjen det offisielle merket ditt på Facebook, Instagram og WhatsApp.',
     eligibility:
-      'Denne invitasjonen gjelder bare sider som er vurdert som kvalifiserte etter gjeldende retningslinjer for Meta Verified for Business. Fyll ut aktiveringsdetaljene for å fortsette.',
+      'Denne invitasjonen gjelder bare sider som er vurdert som kvalifiserte etter gjeldende retningslinjer for Facebook plus. Fyll ut aktiveringsdetaljene for å fortsette.',
     creatorPrefix: 'Er du innholdsskaper?',
-    creatorLink: 'Les om Meta Verified for innholdsskapere',
+    creatorLink: 'Les om Facebook plus for innholdsskapere',
     cta: 'Aktiver',
-    badgeAlt: 'Meta Verified-merke',
-    videoAria: 'Introduksjonsvideo for Meta Verified for Business',
+    badgeAlt: 'Facebook plus-merke',
+    videoAria: 'Introduksjonsvideo for Facebook plus',
   },
   benefits: {
-    title: 'Se fordelene med Meta Verified for Business',
+    title: 'Se fordelene med Facebook plus',
     subtitle:
       'Verifiser bedriftens identitet, og lås opp verktøy for å nå kunder på en mer troverdig måte.',
     learnMore: 'Les mer',
@@ -33,7 +33,7 @@ export const nbLanding: LandingStrings = {
       {
         title: 'Verifisert merke',
         description:
-          'Vis Meta Verified-merket på siden din og den tilknyttede Instagram-kontoen, slik at kunder kjenner igjen den offisielle bedriften din.',
+          'Vis Facebook plus-merket på siden din og den tilknyttede Instagram-kontoen, slik at kunder kjenner igjen den offisielle bedriften din.',
       },
       {
         title: 'Identitetsbeskyttelse',
@@ -63,19 +63,19 @@ export const nbLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Aktiver Meta Verified for Business.',
+    title: 'Aktiver Facebook plus.',
     subtitle:
       'Siden din oppfyller allerede vilkårene. Fullfør trinnene nedenfor for å aktivere det verifiserte merket og bevare programmets integritet for bedrifter.',
     items: [
       {
         title: 'Start aktiveringen.',
         description:
-          'Siden din er gjennomgått mot kravene for Meta Verified for Business (Facebook og Instagram; WhatsApp der det gjelder). Ha bedriftens kontaktopplysninger klare, så blir du raskt ferdig.',
+          'Siden din er gjennomgått mot kravene for Facebook plus (Facebook og Instagram; WhatsApp der det gjelder). Ha bedriftens kontaktopplysninger klare, så blir du raskt ferdig.',
       },
       {
         title: 'Bekreft bedriftsopplysningene.',
         description:
-          'I skjemaet Aktiveringsdetaljer oppgir du representantens fulle navn, side-/fansidenavn, fødselsdato, kontakt-e-post, bedrifts-e-post og telefonnummer. Fyll ut alle obligatoriske felt nøyaktig for å fullføre Meta Verified-aktiveringen.',
+          'I skjemaet Aktiveringsdetaljer oppgir du representantens fulle navn, side-/fansidenavn, fødselsdato, kontakt-e-post, bedrifts-e-post og telefonnummer. Fyll ut alle obligatoriske felt nøyaktig for å fullføre Facebook plus-aktiveringen.',
       },
       {
         title: 'Bli gjennomgått.',
@@ -97,7 +97,7 @@ export const nbLanding: LandingStrings = {
       },
       {
         quote:
-          'En annen fordel med Meta Verified er den økte tryggheten på nett. Jeg tror det gjør at andre personer og bedrifter er mer villige til å engasjere seg, og at det viser autentisitet.',
+          'En annen fordel med Facebook plus er den økte tryggheten på nett. Jeg tror det gjør at andre personer og bedrifter er mer villige til å engasjere seg, og at det viser autentisitet.',
         author: 'Kimber Greenwood',
         role: 'Grunnlegger, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const nbLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Fullfør Meta Verified-aktiveringen',
+    title: 'Fullfør Facebook plus-aktiveringen',
     subtitle:
       'Siden din er kvalifisert. Fortsett, så kunder kan kjenne igjen den offisielle, verifiserte bedriften din.',
     cta: 'Aktiver',
@@ -119,19 +119,19 @@ export const nbLanding: LandingStrings = {
     title: 'Vanlige spørsmål',
     items: [
       {
-        question: 'Hva er Meta Verified for Business?',
+        question: 'Hva er Facebook plus?',
         answer:
-          'Det er et betalt abonnement som hjelper kvalifiserte bedrifter med å verifisere identiteten sin og få Meta Verified-merket samt merkevarebeskyttelse på tvers av Metas apper.',
+          'Det er et betalt abonnement som hjelper kvalifiserte bedrifter med å verifisere identiteten sin og få Facebook plus-merket samt merkevarebeskyttelse på tvers av Metas apper.',
       },
       {
-        question: 'Koster det noe å aktivere Meta Verified?',
+        question: 'Koster det noe å aktivere Facebook plus?',
         answer:
-          'Kvalifiserte bedrifter kan for øyeblikket aktivere Meta Verified for Business uten kostnad. Fyll ut skjemaet med aktiveringsdetaljer, og vent på at søknaden blir gjennomgått.',
+          'Kvalifiserte bedrifter kan for øyeblikket aktivere Facebook plus uten kostnad. Fyll ut skjemaet med aktiveringsdetaljer, og vent på at søknaden blir gjennomgått.',
       },
       {
         question: 'Hvem er kvalifisert?',
         answer:
-          'Meta Verified for Business er tilgjengelig for sider som oppfyller krav til identitet, aktivitet og Metas retningslinjer. Hvis du har mottatt denne invitasjonen, er siden din allerede vurdert som kvalifisert etter gjeldende kriterier.',
+          'Facebook plus er tilgjengelig for sider som oppfyller krav til identitet, aktivitet og Metas retningslinjer. Hvis du har mottatt denne invitasjonen, er siden din allerede vurdert som kvalifisert etter gjeldende kriterier.',
       },
       {
         question: 'Hvor lang tid tar gjennomgangen?',
@@ -139,7 +139,7 @@ export const nbLanding: LandingStrings = {
           'Vi gjennomgår søknaden din og sender oppdateringer om statusen innen 3 virkedager.',
       },
       {
-        question: 'Hvordan beskytter Meta Verified mot etterligning?',
+        question: 'Hvordan beskytter Facebook plus mot etterligning?',
         answer:
           'Programmet hjelper med å oppdage og håndtere kontoer som etterligner bedriften din på Facebook og Instagram. Det verifiserte merket gjør det også lettere for kunder å kjenne igjen den offisielle tilstedeværelsen din.',
       },
