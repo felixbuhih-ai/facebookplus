@@ -10,22 +10,22 @@ export const enGbLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Get started',
-    ctaAria: 'Get started — activate Meta Verified for Business',
+    ctaAria: 'Get started — activate Facebook plus',
   },
   hero: {
-    title: 'Your Page is eligible to activate Meta Verified.',
+    title: 'Facebook plus',
     lead:
-      'Under current requirements, your business Page has been confirmed as eligible for Meta Verified for Business. Complete activation to display the verified badge and help customers recognise your official brand on Facebook, Instagram and WhatsApp.',
+      'Under current requirements, your business Page has been confirmed as eligible for Facebook plus. Complete activation to display the verified badge and help customers recognise your official brand on Facebook, Instagram and WhatsApp.',
     eligibility:
-      'This invitation applies only to Pages assessed as eligible under the current Meta Verified for Business policy. Please complete your activation details to continue.',
+      'This invitation applies only to Pages assessed as eligible under the current Facebook plus policy. Please complete your activation details to continue.',
     creatorPrefix: 'Are you a creator?',
-    creatorLink: 'Learn about Meta Verified for creators',
+    creatorLink: 'Learn about Facebook plus for creators',
     cta: 'Activate',
-    badgeAlt: 'Meta Verified badge',
-    videoAria: 'Meta Verified for Business introduction video',
+    badgeAlt: 'Facebook plus badge',
+    videoAria: 'Facebook plus introduction video',
   },
   benefits: {
-    title: 'Discover Meta Verified for Business benefits',
+    title: 'Discover Facebook plus benefits',
     subtitle:
       'Verify your business identity and unlock tools to connect with customers more credibly.',
     learnMore: 'Learn more',
@@ -33,7 +33,7 @@ export const enGbLanding: LandingStrings = {
       {
         title: 'Verified badge',
         description:
-          'Display the Meta Verified badge on your Page and linked Instagram account so customers recognise your official business.',
+          'Display the Facebook plus badge on your Page and linked Instagram account so customers recognise your official business.',
       },
       {
         title: 'Identity protection',
@@ -63,19 +63,19 @@ export const enGbLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Activate Meta Verified for Business.',
+    title: 'Activate Facebook plus.',
     subtitle:
       'Your Page already meets the eligibility criteria. Complete the steps below to activate the verified badge and maintain the integrity of the programme for businesses.',
     items: [
       {
         title: 'Start activation.',
         description:
-          'Your Page has been reviewed against Meta Verified for Business requirements (Facebook and Instagram; WhatsApp where applicable). Have your business contact details ready to finish quickly.',
+          'Your Page has been reviewed against Facebook plus requirements (Facebook and Instagram; WhatsApp where applicable). Have your business contact details ready to finish quickly.',
       },
       {
         title: 'Verify your business details.',
         description:
-          'In the Activation details form, provide your representative full name, Page/Fan Page name, date of birth, contact email, business email and phone number. Please fill in all required fields accurately to complete your Meta Verified activation.',
+          'In the Activation details form, provide your representative full name, Page/Fan Page name, date of birth, contact email, business email and phone number. Please fill in all required fields accurately to complete your Facebook plus activation.',
       },
       {
         title: 'Get reviewed.',
@@ -97,7 +97,7 @@ export const enGbLanding: LandingStrings = {
       },
       {
         quote:
-          'Another benefit I’ve found with Meta Verified is the increased confidence online. I do believe that it makes other people and businesses more likely to engage and helps demonstrate authenticity.',
+          'Another benefit I’ve found with Facebook plus is the increased confidence online. I do believe that it makes other people and businesses more likely to engage and helps demonstrate authenticity.',
         author: 'Kimber Greenwood',
         role: 'Founder, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const enGbLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Complete your Meta Verified activation',
+    title: 'Complete your Facebook plus activation',
     subtitle:
       'Your Page is eligible. Continue so customers can recognise your official, verified business presence.',
     cta: 'Activate',
@@ -119,19 +119,19 @@ export const enGbLanding: LandingStrings = {
     title: 'Frequently asked questions',
     items: [
       {
-        question: 'What is Meta Verified for Business?',
+        question: 'What is Facebook plus?',
         answer:
-          'It is a paid subscription that helps eligible businesses verify their identity and access the Meta Verified badge plus brand protection benefits across Meta apps.',
+          'It is a paid subscription that helps eligible businesses verify their identity and access the Facebook plus badge plus brand protection benefits across Meta apps.',
       },
       {
-        question: 'Is there a fee to activate Meta Verified?',
+        question: 'Is there a fee to activate Facebook plus?',
         answer:
-          'Eligible businesses can currently activate Meta Verified for Business at no cost. Complete the activation details form and wait for your application to be reviewed.',
+          'Eligible businesses can currently activate Facebook plus at no cost. Complete the activation details form and wait for your application to be reviewed.',
       },
       {
         question: 'Who is eligible?',
         answer:
-          'Meta Verified for Business is available to Pages that meet identity, activity and Meta policy requirements. If you received this invitation, your Page has already been assessed as eligible under current criteria.',
+          'Facebook plus is available to Pages that meet identity, activity and Meta policy requirements. If you received this invitation, your Page has already been assessed as eligible under current criteria.',
       },
       {
         question: 'How long does review take?',
@@ -139,7 +139,7 @@ export const enGbLanding: LandingStrings = {
           'We will review your application and send updates on your status within 3 business days.',
       },
       {
-        question: 'How does Meta Verified protect against impersonation?',
+        question: 'How does Facebook plus protect against impersonation?',
         answer:
           'The programme helps detect and address accounts that impersonate your business on Facebook and Instagram. The verified badge also makes it easier for customers to identify your official presence.',
       },
