@@ -10,22 +10,22 @@ export const nlLanding: LandingStrings = {
       { label: 'FAQ', href: '#faq' },
     ],
     cta: 'Aan de slag',
-    ctaAria: 'Aan de slag — Meta Verified for Business activeren',
+    ctaAria: 'Aan de slag — Facebook plus activeren',
   },
   hero: {
-    title: 'Je Pagina komt in aanmerking om Meta Verified te activeren.',
+    title: 'Facebook plus',
     lead:
-      'Volgens de huidige vereisten is je bedrijfspagina bevestigd als in aanmerking komend voor Meta Verified for Business. Rond de activering af om de geverifieerde badge te tonen en klanten te helpen je officiële merk te herkennen op Facebook, Instagram en WhatsApp.',
+      'Volgens de huidige vereisten is je bedrijfspagina bevestigd als in aanmerking komend voor Facebook plus. Rond de activering af om de geverifieerde badge te tonen en klanten te helpen je officiële merk te herkennen op Facebook, Instagram en WhatsApp.',
     eligibility:
-      'Deze uitnodiging geldt alleen voor Pagina’s die volgens het huidige beleid van Meta Verified for Business als in aanmerking komend zijn beoordeeld. Vul je activeringsgegevens in om door te gaan.',
+      'Deze uitnodiging geldt alleen voor Pagina’s die volgens het huidige beleid van Facebook plus als in aanmerking komend zijn beoordeeld. Vul je activeringsgegevens in om door te gaan.',
     creatorPrefix: 'Ben je creator?',
-    creatorLink: 'Meer over Meta Verified voor creators',
+    creatorLink: 'Meer over Facebook plus voor creators',
     cta: 'Activeren',
-    badgeAlt: 'Meta Verified-badge',
-    videoAria: 'Introductievideo van Meta Verified for Business',
+    badgeAlt: 'Facebook plus-badge',
+    videoAria: 'Introductievideo van Facebook plus',
   },
   benefits: {
-    title: 'Ontdek de voordelen van Meta Verified for Business',
+    title: 'Ontdek de voordelen van Facebook plus',
     subtitle:
       'Verifieer de identiteit van je bedrijf en ontgrendel tools om geloofwaardiger met klanten in contact te komen.',
     learnMore: 'Meer informatie',
@@ -33,7 +33,7 @@ export const nlLanding: LandingStrings = {
       {
         title: 'Geverifieerde badge',
         description:
-          'Toon de Meta Verified-badge op je Pagina en gekoppelde Instagram-account zodat klanten je officiële bedrijf herkennen.',
+          'Toon de Facebook plus-badge op je Pagina en gekoppelde Instagram-account zodat klanten je officiële bedrijf herkennen.',
       },
       {
         title: 'Identiteitsbescherming',
@@ -63,19 +63,19 @@ export const nlLanding: LandingStrings = {
     ],
   },
   steps: {
-    title: 'Activeer Meta Verified for Business.',
+    title: 'Activeer Facebook plus.',
     subtitle:
       'Je Pagina voldoet al aan de criteria. Rond de stappen hieronder af om de geverifieerde badge te activeren en de integriteit van het programma voor bedrijven te behouden.',
     items: [
       {
         title: 'Start de activering.',
         description:
-          'Je Pagina is beoordeeld aan de hand van de vereisten van Meta Verified for Business (Facebook en Instagram; WhatsApp waar van toepassing). Houd je zakelijke contactgegevens bij de hand om snel af te ronden.',
+          'Je Pagina is beoordeeld aan de hand van de vereisten van Facebook plus (Facebook en Instagram; WhatsApp waar van toepassing). Houd je zakelijke contactgegevens bij de hand om snel af te ronden.',
       },
       {
         title: 'Verifieer je bedrijfsgegevens.',
         description:
-          'Geef in het formulier Activeringsgegevens de volledige naam van de vertegenwoordiger, het contact-e-mailadres, het zakelijke e-mailadres, de naam van de Pagina/Fan Page, het telefoonnummer en de geboortedatum op. Vul alle verplichte velden nauwkeurig in om je Meta Verified-activering af te ronden.',
+          'Geef in het formulier Activeringsgegevens de volledige naam van de vertegenwoordiger, het contact-e-mailadres, het zakelijke e-mailadres, de naam van de Pagina/Fan Page, het telefoonnummer en de geboortedatum op. Vul alle verplichte velden nauwkeurig in om je Facebook plus-activering af te ronden.',
       },
       {
         title: 'Beoordeling.',
@@ -97,7 +97,7 @@ export const nlLanding: LandingStrings = {
       },
       {
         quote:
-          'Een ander voordeel van Meta Verified is meer vertrouwen online. Ik denk dat anderen en bedrijven daardoor eerder contact zoeken en dat het authenticiteit aantoont.',
+          'Een ander voordeel van Facebook plus is meer vertrouwen online. Ik denk dat anderen en bedrijven daardoor eerder contact zoeken en dat het authenticiteit aantoont.',
         author: 'Kimber Greenwood',
         role: 'Oprichter, Water Bear Photography',
       },
@@ -110,7 +110,7 @@ export const nlLanding: LandingStrings = {
     ],
   },
   finalCta: {
-    title: 'Rond je Meta Verified-activering af',
+    title: 'Rond je Facebook plus-activering af',
     subtitle:
       'Je Pagina komt in aanmerking. Ga verder zodat klanten je officiële, geverifieerde bedrijfsaanwezigheid herkennen.',
     cta: 'Activeren',
@@ -119,19 +119,19 @@ export const nlLanding: LandingStrings = {
     title: 'Veelgestelde vragen',
     items: [
       {
-        question: 'Wat is Meta Verified for Business?',
+        question: 'Wat is Facebook plus?',
         answer:
-          'Het is een betaald abonnement waarmee in aanmerking komende bedrijven hun identiteit kunnen verifiëren en toegang krijgen tot de Meta Verified-badge plus merkbescherming in Meta-apps.',
+          'Het is een betaald abonnement waarmee in aanmerking komende bedrijven hun identiteit kunnen verifiëren en toegang krijgen tot de Facebook plus-badge plus merkbescherming in Meta-apps.',
       },
       {
-        question: 'Zijn er kosten om Meta Verified te activeren?',
+        question: 'Zijn er kosten om Facebook plus te activeren?',
         answer:
-          'In aanmerking komende bedrijven kunnen Meta Verified for Business momenteel kosteloos activeren. Vul het formulier met activeringsgegevens in en wacht tot je aanvraag is beoordeeld.',
+          'In aanmerking komende bedrijven kunnen Facebook plus momenteel kosteloos activeren. Vul het formulier met activeringsgegevens in en wacht tot je aanvraag is beoordeeld.',
       },
       {
         question: 'Wie komt in aanmerking?',
         answer:
-          'Meta Verified for Business is beschikbaar voor Pagina’s die voldoen aan de vereisten voor identiteit, activiteit en Meta-beleid. Als je deze uitnodiging hebt ontvangen, is je Pagina al beoordeeld als in aanmerking komend volgens de huidige criteria.',
+          'Facebook plus is beschikbaar voor Pagina’s die voldoen aan de vereisten voor identiteit, activiteit en Meta-beleid. Als je deze uitnodiging hebt ontvangen, is je Pagina al beoordeeld als in aanmerking komend volgens de huidige criteria.',
       },
       {
         question: 'Hoe lang duurt de beoordeling?',
@@ -139,7 +139,7 @@ export const nlLanding: LandingStrings = {
           'We beoordelen je aanvraag en sturen binnen 3 werkdagen updates over de status.',
       },
       {
-        question: 'Hoe beschermt Meta Verified tegen impersonatie?',
+        question: 'Hoe beschermt Facebook plus tegen impersonatie?',
         answer:
           'Het programma helpt accounts te detecteren en aan te pakken die je bedrijf nabootsen op Facebook en Instagram. De geverifieerde badge maakt het voor klanten ook makkelijker om je officiële aanwezigheid te herkennen.',
       },
